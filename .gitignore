@@ -1,0 +1,34 @@
+# Build output
+build/
+build_*/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.obj
+*.d
+
+# IDE files
+.mxproject
+.cproject
+.project
+.settings/
+Debug/
+Release/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Misc
+*.tmp
+*.log
