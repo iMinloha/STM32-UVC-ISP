@@ -54,7 +54,7 @@ void testTask(void const * argument) {
              * Returns 1 only if the buffer was actually modified by at least
              * one stage. With default identity config, all stages fast-path
              * skip and return 0 — no cache maintenance needed.
-             * ================================================================ */
+             * =============================================================== */
             if (ISP_Pipeline_Process((uint16_t *)src, OV5640_Width, OV5640_Height)) {
                 /* CPU modified the buffer: clean D-Cache so the JPEG HW
                  * encoder DMA sees updated pixel data. Aligned to 32 bytes
